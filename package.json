@@ -35,7 +35,7 @@
     "@mantine/hooks": "^9.6.0",
     "@tabler/icons-react": "^3.50.0",
     "i18next": "^25.3.1",
-    "lucide-react": "^1.48.0",
+    "lucide-react": "^1.83.0",
     "react": "^19.3.0",
     "react-dom": "^19.3.0",
     "react-i18next": "^15.6.0",
