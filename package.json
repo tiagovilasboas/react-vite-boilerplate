@@ -41,7 +41,7 @@
     "react-i18next": "^15.6.0",
     "react-router-dom": "^7.6.3",
     "zod": "^3.25.74",
-    "zustand": "^5.0.6"
+    "zustand": "^5.1.0"
   },
   "devDependencies": {
     "@commitlint/cli": "^21.2.3",
